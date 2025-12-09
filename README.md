@@ -17,7 +17,7 @@ A modern, feature-rich web application for Indian shopping malls that helps visi
 
 Super Mall is a comprehensive shopping mall management application designed to enhance the shopping experience for visitors while providing mall administrators with powerful tools to manage shops, offers, categories, and floor layouts.
 
-**Live Project**: https://lovable.dev/projects/7e94a3d0-e574-412f-bbf4-324fbd4f2ca2
+**Live Project**: https://supermallpro.netlify.app/
 
 ## ✨ Features
 
