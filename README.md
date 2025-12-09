@@ -145,21 +145,12 @@ The application is fully responsive and optimized for:
 
 ## 🚀 Deployment
 
-### Using Lovable
-1. Open [Lovable Project](https://lovable.dev/projects/7e94a3d0-e574-412f-bbf4-324fbd4f2ca2)
-2. Click **Share → Publish**
-
 ### Custom Domain
 1. Navigate to **Project > Settings > Domains**
 2. Click **Connect Domain**
 3. Follow DNS configuration instructions
 
-Read more: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
-
 ## 📄 License
 
 This project is private and proprietary.
 
----
-
-Built with ❤️ using [Lovable](https://lovable.dev)
